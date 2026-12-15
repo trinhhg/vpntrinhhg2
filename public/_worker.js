@@ -1,5 +1,5 @@
-WORKER_API_ORIGIN = "https://vpntrinhhg2worker.onepiecechapter.workers.dev"
-CANONICAL_ORIGIN = "https://vpntrinhhg2.pages.dev"
+const WORKER_API_ORIGIN = "https://vpntrinhhg2worker.onepiecechapter.workers.dev";
+const CANONICAL_ORIGIN = "https://vpntrinhhg2.pages.dev";
 
 const SITE_MARKDOWN = `# VPN Trinh Hg — Dịch Vụ VPN Tốc Độ Cao & Đa Nền Tảng
 
