@@ -8,12 +8,12 @@ inbounds (mixed+tun), route rules đầy đủ, experimental cache+clash_api
 
 import os, requests, base64, urllib.parse, re, datetime, yaml, json, sys, time
 
-WORKER_DOMAIN  = "https://vpntrinhhg3worker.lucastanora.workers.dev"
+WORKER_DOMAIN = "https://vpntrinhhg2worker.onepiecechapter.workers.dev"
 API_LINKS      = f"{WORKER_DOMAIN}/api/links"
 API_BATCH_PUSH = f"{WORKER_DOMAIN}/api/push_data_batch"
 
 INFO_NODES = [
-    "🌐 Website: vpntrinhhg.pages.dev",
+    "🌐 Website: vpntrinhhg2.pages.dev",
     "📞 Zalo hỗ trợ: 0917678211",
 ]
 INFO_SKIP_KW = ["剩余流量", "距离下次重置", "套餐到期", "官网", "kitty.fo"]
